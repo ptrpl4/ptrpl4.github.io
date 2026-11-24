@@ -739,6 +739,11 @@ a.back:hover {
     line-height: 1.4;
 }
 
+/* A break inside a label strands its trailing ↗ on the next line. */
+.cv-entry h3 a {
+    white-space: nowrap;
+}
+
 /* Title row, shared by the page header and each project entry: the name at the
    left, the qualifier pushed to the far right. space-between rather than
    margin-left: auto, so when FIGa's four platforms no longer fit beside the
